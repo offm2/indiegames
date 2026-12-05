@@ -1,7 +1,7 @@
 {
   "id": "Simplified-Gamebook",
   "title": "Simplified gamebook engine",
-  "description": "It's a simplified gamebook engine to play gamebooks over the net - Gamebook displayed : From the Shadows - a collaborative work made by fans of the genre'!",
+  "description": "It's a simplified gamebook engine to play gamebooks over the net - a collaborative work made by fans of the genre'!",
   "genre": "RPG",
   "year": 2026,
   "icon": "🎲",
@@ -9,7 +9,7 @@
   "thumbnail": "",
   "mobileFriendly": true,
   "aspectRatio": "9/16",
-  "itchEmbedUrl": "https://itch.io/embed-upload/20944116?color=333333",
+  "itchEmbedUrl": "https://itch.io/embed-upload/21131021?color=333333",
   "itchPageUrl": "https://themostimportantperson.itch.io/ff-fan-engine",
   "tags": ["rpg", "gamebook", "singleplayer"]
 }
