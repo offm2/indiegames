@@ -12,7 +12,8 @@ A curated collection of independent games, prototypes, and arcade experiments—
 
 ```text
 indiegames/
-├── games/                  # Individual game folders or entry points
-│   ├── <game-slug>/
+├── data/games/                  # Individual game folders or entry points
+│   ├── /
 │   └── ...
-└── README.md
+└── games.html
+
